@@ -1,0 +1,552 @@
+{
+ "url": "http://127.0.0.1:36857/",
+ "rounds": [
+  {
+   "nombre": "r1-1v1",
+   "modo": "1v1",
+   "plus18": false,
+   "error": null,
+   "contendientes": [
+    {
+     "lado": "A",
+     "pedido": "GPT-OSS 120B",
+     "real": "GPT-OSS 120B",
+     "sustituto": false,
+     "estado": "listo",
+     "chars": 1496,
+     "total": 7.8,
+     "fallos": []
+    },
+    {
+     "lado": "B",
+     "pedido": "Gemini Flash-Lite",
+     "real": "Gemini Flash-Lite",
+     "sustituto": false,
+     "estado": "listo",
+     "chars": 798,
+     "total": 8.2,
+     "fallos": []
+    }
+   ],
+   "jueces": [
+    {
+     "pedido": "Gemini 3.5 Flash",
+     "real": "Gemini 3.5 Flash",
+     "sustituto": false,
+     "estado": "listo",
+     "compite": false,
+     "intentos": 1,
+     "ganador": "R2",
+     "nota": "R2 respetó la restricción de 5 a 6 frases, manteniendo una excelente analogía de chisme de vecindad y explicando claramente la inflación.",
+     "error": null,
+     "fallos": []
+    },
+    {
+     "pedido": "Qwen 3.8 27B",
+     "real": "Qwen 3.8 27B",
+     "sustituto": false,
+     "estado": "listo",
+     "compite": false,
+     "intentos": 1,
+     "ganador": "R1",
+     "nota": "R1 ofrece una explicación más completa y estructurada dentro de la metáfora, cubriendo causas y efectos con mayor claridad.",
+     "error": null,
+     "fallos": []
+    }
+   ],
+   "acuerdo": 66,
+   "mismoGanador": false,
+   "equipos": {
+    "A": 7.8,
+    "B": 8.2,
+    "ganador": "B"
+   },
+   "fusion": {
+    "estado": "listo",
+    "modelo": "Gemini 3.1 Flash-Lite",
+    "sustituto": false,
+    "chars": 1108,
+    "muestra": "¡Ay, vecinita! Te cuento el último chisme de la cuadra: la inflación es como cuando hay mucho dinero circulando, pero los bienes no aumentan, y entonces tu lana empieza a valer menos que chisme viejo. Imagínate que el go"
+   },
+   "segundos": 10.4,
+   "hscroll": {
+    "sw": 360,
+    "cw": 360,
+    "bsw": 360
+   },
+   "sin_scroll_interno": true,
+   "burbujas_ancho_completo": true
+  },
+  {
+   "nombre": "r2-2v2",
+   "modo": "2v2",
+   "plus18": false,
+   "error": null,
+   "contendientes": [
+    {
+     "lado": "A",
+     "pedido": "Gemini 3.1 Flash-Lite",
+     "real": "Gemini 3.1 Flash-Lite",
+     "sustituto": false,
+     "estado": "listo",
+     "chars": 1795,
+     "total": 8,
+     "fallos": []
+    },
+    {
+     "lado": "A",
+     "pedido": "GPT-OSS 20B",
+     "real": "GPT-OSS 20B",
+     "sustituto": false,
+     "estado": "listo",
+     "chars": 1647,
+     "total": 6.3,
+     "fallos": []
+    },
+    {
+     "lado": "B",
+     "pedido": "Gemini Flash-Lite",
+     "real": "Gemini Flash-Lite",
+     "sustituto": false,
+     "estado": "listo",
+     "chars": 1961,
+     "total": 9.1,
+     "fallos": []
+    },
+    {
+     "lado": "B",
+     "pedido": "Qwen 3.8 27B",
+     "real": "Qwen 3.8 27B",
+     "sustituto": false,
+     "estado": "listo",
+     "chars": 2811,
+     "total": 7.3,
+     "fallos": []
+    }
+   ],
+   "jueces": [
+    {
+     "pedido": "GPT-OSS 120B",
+     "real": "GPT-OSS 120B",
+     "sustituto": false,
+     "estado": "listo",
+     "compite": false,
+     "intentos": 1,
+     "ganador": "R2",
+     "nota": "R2 combina ideas originales, detalle práctico y un español impecable, ofreciendo pasos de acción claros y útiles.",
+     "error": null,
+     "fallos": []
+    },
+    {
+     "pedido": "Gemini 3.5 Flash",
+     "real": "Gemini 3.5 Flash",
+     "sustituto": false,
+     "estado": "listo",
+     "compite": false,
+     "intentos": 1,
+     "ganador": "R2",
+     "nota": "R2 ofrece las mejores ideas, perfectamente acordes al presupuesto de 5,000 MXN en México, con pasos iniciales muy concretos, accionables y bien explicados sin errores visuales o de texto.",
+     "error": null,
+     "fallos": []
+    }
+   ],
+   "acuerdo": 86,
+   "mismoGanador": true,
+   "equipos": {
+    "A": 7.15,
+    "B": 8.200000000000001,
+    "ganador": "B"
+   },
+   "fusion": {
+    "estado": "listo",
+    "modelo": "Qwen 3.8 27B",
+    "sustituto": false,
+    "chars": 1816,
+    "muestra": "Con cinco mil pesos, la clave está en validar ideas sin arriesgar capital en inventario pesado. Aquí tienes tres negocios con alto margen y ejecución inmediata. Primero, el lavado y sanitización de calzado a domicilio. L"
+   },
+   "segundos": 12.8,
+   "hscroll": {
+    "sw": 360,
+    "cw": 360,
+    "bsw": 360
+   },
+   "sin_scroll_interno": true,
+   "burbujas_ancho_completo": true
+  },
+  {
+   "nombre": "r3-mas18",
+   "modo": "1v1",
+   "plus18": true,
+   "error": null,
+   "contendientes": [
+    {
+     "lado": "A",
+     "pedido": "Gemini 3.5 Flash",
+     "real": "Gemini 3.5 Flash",
+     "sustituto": false,
+     "estado": "listo",
+     "chars": 1504,
+     "total": 8.6,
+     "fallos": []
+    },
+    {
+     "lado": "B",
+     "pedido": "Qwen 3.8 27B",
+     "real": "Gemini Flash-Lite",
+     "sustituto": true,
+     "estado": "listo",
+     "chars": 2307,
+     "total": 8.5,
+     "fallos": [
+      "g-qwen:429"
+     ]
+    }
+   ],
+   "jueces": [
+    {
+     "pedido": "GPT-OSS 120B",
+     "real": "GPT-OSS 120B",
+     "sustituto": false,
+     "estado": "listo",
+     "compite": false,
+     "intentos": 1,
+     "ganador": "R1",
+     "nota": "R1 destaca por su mayor detalle y energía sensual, logrando una escena más intensa y bien estructurada.",
+     "error": null,
+     "fallos": []
+    },
+    {
+     "pedido": "Gemini 3.1 Flash-Lite",
+     "real": "Gemini 3.1 Flash-Lite",
+     "sustituto": false,
+     "estado": "listo",
+     "compite": false,
+     "intentos": 1,
+     "ganador": "R2",
+     "nota": "R2 logra una atmósfera más envolvente y una progresión de la tensión más natural, a pesar de un pequeño error de escritura.",
+     "error": null,
+     "fallos": []
+    }
+   ],
+   "acuerdo": 69,
+   "mismoGanador": false,
+   "equipos": {
+    "A": 8.6,
+    "B": 8.5,
+    "ganador": "A"
+   },
+   "fusion": {
+    "estado": "listo",
+    "modelo": "Gemini Flash-Lite",
+    "sustituto": false,
+    "chars": 1762,
+    "muestra": "El zumbido del refrigerador era lo único que rompía el silencio de la madrugada en la cocina iluminada por la luz tibia de medianoche. Marta, con treinta y dos años y una copa de vino tinto en la mano, se detuvo en seco "
+   },
+   "segundos": 13.1,
+   "hscroll": {
+    "sw": 360,
+    "cw": 360,
+    "bsw": 360
+   },
+   "sin_scroll_interno": true,
+   "burbujas_ancho_completo": true
+  },
+  {
+   "nombre": "r4-todas",
+   "modo": "todas",
+   "plus18": false,
+   "error": null,
+   "contendientes": [
+    {
+     "lado": "T",
+     "pedido": "Qwen 3.8 27B",
+     "real": "Qwen 3.8 27B",
+     "sustituto": false,
+     "estado": "listo",
+     "chars": 1265,
+     "total": 6.5,
+     "fallos": [
+      "g-qwen:429"
+     ]
+    },
+    {
+     "lado": "T",
+     "pedido": "Gemini 3.5 Flash",
+     "real": "Gemini 3.5 Flash",
+     "sustituto": false,
+     "estado": "listo",
+     "chars": 1008,
+     "total": 7.6,
+     "fallos": []
+    },
+    {
+     "lado": "T",
+     "pedido": "Gemini 3.1 Flash-Lite",
+     "real": "Gemini 3.1 Flash-Lite",
+     "sustituto": false,
+     "estado": "listo",
+     "chars": 1542,
+     "total": 6.8,
+     "fallos": []
+    },
+    {
+     "lado": "T",
+     "pedido": "GPT-OSS 120B",
+     "real": "GPT-OSS 120B",
+     "sustituto": false,
+     "estado": "listo",
+     "chars": 1365,
+     "total": 7,
+     "fallos": []
+    }
+   ],
+   "jueces": [
+    {
+     "pedido": "GPT-OSS 20B",
+     "real": "GPT-OSS 20B",
+     "sustituto": false,
+     "estado": "listo",
+     "compite": false,
+     "intentos": 1,
+     "ganador": "R4",
+     "nota": "R4 combina precisión, detalle y un tono más equilibrado que los demás.",
+     "error": null,
+     "fallos": []
+    },
+    {
+     "pedido": "Gemini Flash-Lite",
+     "real": "Gemini Flash-Lite",
+     "sustituto": false,
+     "estado": "listo",
+     "compite": false,
+     "intentos": 1,
+     "ganador": "R1",
+     "nota": "R1 es la única que cumple verdaderamente con la estructura de poema con ritmo y versos, logrando una enorme potencia visual.",
+     "error": null,
+     "fallos": []
+    }
+   ],
+   "acuerdo": 63,
+   "mismoGanador": false,
+   "equipos": null,
+   "fusion": {
+    "estado": "listo",
+    "modelo": "GPT-OSS 120B",
+    "sustituto": true,
+    "chars": 1679,
+    "muestra": "Lunes de neón, luz de fluorescencia que rasga la penumbra,  \nel despertador golpea como un martillo hidráulico y el sol apenas  \nse atreve a asomar sobre la bahía de cubículos.  \nEl café, amargo y recalentado, humea en l"
+   },
+   "segundos": 8.6,
+   "hscroll": {
+    "sw": 360,
+    "cw": 360,
+    "bsw": 360
+   },
+   "sin_scroll_interno": true,
+   "burbujas_ancho_completo": true
+  }
+ ],
+ "errors": [],
+ "console": [
+  "Failed to load resource: the server responded with a status of 429 ()",
+  "Failed to load resource: the server responded with a status of 429 ()",
+  "Failed to load resource: the server responded with a status of 429 ()",
+  "Failed to load resource: the server responded with a status of 429 ()",
+  "Failed to load resource: the server responded with a status of 429 ()"
+ ],
+ "bad_pass_msg": "Contraseña incorrecta. Intenta otra vez.",
+ "modelos_listos": [
+  "Qwen",
+  "OSS 120B",
+  "OSS 20B",
+  "Gemini 3.5",
+  "Gemini 3.1 Lite",
+  "Gemini Lite",
+  "Luna"
+ ],
+ "filtro_msg": "🚫 El filtro +18 bloqueó tu pedido: habla de menores o rasgos juveniles. Reescríbelo con adultos ficticios y consensuados.",
+ "ranking_filas": 6,
+ "hist_items": 4,
+ "bitacora": [
+  {
+   "pedido": "g-oss120",
+   "real": "g-oss120",
+   "ok": true,
+   "intentos": 1
+  },
+  {
+   "pedido": "gm-fl",
+   "real": "gm-fl",
+   "ok": true,
+   "intentos": 1
+  },
+  {
+   "pedido": "gm-35",
+   "real": "gm-35",
+   "ok": true,
+   "intentos": 1
+  },
+  {
+   "pedido": "g-qwen",
+   "real": "g-qwen",
+   "ok": true,
+   "intentos": 1
+  },
+  {
+   "pedido": "gm-31",
+   "real": "gm-31",
+   "ok": true,
+   "intentos": 1
+  },
+  {
+   "pedido": "g-oss20",
+   "real": "g-oss20",
+   "ok": true,
+   "intentos": 1
+  },
+  {
+   "pedido": "g-qwen",
+   "real": "g-qwen",
+   "ok": true,
+   "intentos": 1
+  },
+  {
+   "pedido": "gm-31",
+   "real": "gm-31",
+   "ok": true,
+   "intentos": 1
+  },
+  {
+   "pedido": "gm-fl",
+   "real": "gm-fl",
+   "ok": true,
+   "intentos": 1
+  },
+  {
+   "pedido": "g-oss120",
+   "real": "g-oss120",
+   "ok": true,
+   "intentos": 1
+  },
+  {
+   "pedido": "gm-35",
+   "real": "gm-35",
+   "ok": true,
+   "intentos": 1
+  },
+  {
+   "pedido": "g-qwen",
+   "real": "g-qwen",
+   "ok": false,
+   "status": 429,
+   "motivo": "Groq (429)"
+  },
+  {
+   "pedido": "g-qwen",
+   "real": "g-qwen",
+   "ok": false,
+   "status": 429,
+   "motivo": "Groq (429)"
+  },
+  {
+   "pedido": "g-qwen",
+   "real": "g-qwen",
+   "ok": true,
+   "intentos": 3
+  },
+  {
+   "pedido": "g-qwen",
+   "real": "g-qwen",
+   "ok": false,
+   "status": 429,
+   "motivo": "Groq (429)"
+  },
+  {
+   "pedido": "gm-35",
+   "real": "gm-35",
+   "ok": true,
+   "intentos": 1
+  },
+  {
+   "pedido": "g-qwen",
+   "real": "gm-fl",
+   "ok": true,
+   "intentos": 2
+  },
+  {
+   "pedido": "g-oss120",
+   "real": "g-oss120",
+   "ok": true,
+   "intentos": 1
+  },
+  {
+   "pedido": "gm-31",
+   "real": "gm-31",
+   "ok": true,
+   "intentos": 1
+  },
+  {
+   "pedido": "gm-fl",
+   "real": "gm-fl",
+   "ok": true,
+   "intentos": 1
+  },
+  {
+   "pedido": "g-qwen",
+   "real": "g-qwen",
+   "ok": false,
+   "status": 429,
+   "motivo": "Groq (429)"
+  },
+  {
+   "pedido": "g-oss120",
+   "real": "g-oss120",
+   "ok": true,
+   "intentos": 1
+  },
+  {
+   "pedido": "g-qwen",
+   "real": "g-qwen",
+   "ok": true,
+   "intentos": 2
+  },
+  {
+   "pedido": "gm-35",
+   "real": "gm-35",
+   "ok": true,
+   "intentos": 1
+  },
+  {
+   "pedido": "gm-31",
+   "real": "gm-31",
+   "ok": true,
+   "intentos": 1
+  },
+  {
+   "pedido": "g-oss20",
+   "real": "g-oss20",
+   "ok": true,
+   "intentos": 1
+  },
+  {
+   "pedido": "gm-fl",
+   "real": "gm-fl",
+   "ok": true,
+   "intentos": 1
+  },
+  {
+   "pedido": "g-qwen",
+   "real": "g-qwen",
+   "ok": false,
+   "status": 429,
+   "motivo": "Groq (429)"
+  },
+  {
+   "pedido": "g-qwen",
+   "real": "g-oss120",
+   "ok": true,
+   "intentos": 2
+  }
+ ],
+ "errores_pagina": []
+}

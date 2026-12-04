@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0a0a14">
+<meta name="color-scheme" content="dark">
+<title>IA vs IA · La Arena</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+
+<!-- Puerta +18 -->
+<div class="puerta" id="gate18" hidden>
+  <div class="puerta-caja">
+    <div class="logo-vs"><span>IA</span><b>VS</b><span>IA</span></div>
+    <h1>Solo para adultos</h1>
+    <p>Esta arena tiene un modo con contenido para mayores de edad. Confirma que tienes <strong>18 años o más</strong> para entrar.</p>
+    <button class="gran" id="btn18si">Sí, tengo 18 años o más</button>
+    <button class="sec" id="btn18no">No, salir</button>
+  </div>
+</div>
+
+<!-- Contraseña para destapar las llaves -->
+<div class="puerta" id="gatePass" hidden>
+  <form class="puerta-caja" id="formPass" autocomplete="off">
+    <div class="logo-vs"><span>IA</span><b>VS</b><span>IA</span></div>
+    <h1>Contraseña</h1>
+    <p>Pon la misma contraseña de Amigas para activar los modelos gratis. Solo se pide una vez en este cel.</p>
+    <input type="password" id="inPass" placeholder="Contraseña" autocomplete="current-password" enterkeyhint="go">
+    <div class="error" id="errPass" role="alert" hidden></div>
+    <button class="gran" type="submit" id="btnPass">Entrar</button>
+    <button class="sec" type="button" id="btnSinLlaves">Entrar sin llaves (solo Luna)</button>
+  </form>
+</div>
+
+<!-- Animación VS -->
+<div class="vs-overlay" id="vsOverlay" aria-hidden="true">
+  <div class="vs-lado a" id="vsA"></div>
+  <div class="vs-centro">VS</div>
+  <div class="vs-lado b" id="vsB"></div>
+</div>
+
+<header class="top">
+  <div class="marca"><span class="m-a">IA</span><b>VS</b><span class="m-b">IA</span></div>
+  <span class="badge18" id="badge18" hidden>+18</span>
+  <span class="sub">La Arena</span>
+</header>
+
+<main id="app">
+  <!-- ARENA -->
+  <section class="vista" id="vArena">
+    <div class="card" id="cPrompt">
+      <label for="prompt" class="etq">Tu pregunta o reto</label>
+      <textarea id="prompt" rows="3" maxlength="1200" placeholder="Ej: Explícame la inflación como si fuera un chisme de vecindad"></textarea>
+      <div class="ejemplos" id="ejemplos"></div>
+      <div class="fila-opc">
+        <label class="switch" for="chk18"><input type="checkbox" id="chk18"><span class="sw"></span><span class="sw-t">Modo +18</span></label>
+        <div class="seg chico" id="segLargo" role="group" aria-label="Largo de respuesta"></div>
+      </div>
+      <p class="aviso18" id="aviso18" hidden>Solo adultos ficticios y consensuados. Nunca menores ni nada juvenil, personas reales, falta de consentimiento o algo ilegal: el filtro bloquea eso.</p>
+    </div>
+
+    <div class="seg modo" id="segModo" role="group" aria-label="Modo de pelea">
+      <button data-modo="1v1" class="on">1 vs 1</button>
+      <button data-modo="2v2">2 vs 2</button>
+      <button data-modo="todas">Todas</button>
+    </div>
+
+    <div class="lados" id="lados">
+      <div class="lado A" id="ladoA"></div>
+      <div class="vs-mini" id="vsMini">VS</div>
+      <div class="lado B" id="ladoB"></div>
+    </div>
+
+    <details class="card jueces-cfg" id="cfgJueces">
+      <summary>⚖️ Jueces y fusionador: <span id="resJueces">automático</span></summary>
+      <div class="cfg-fila"><label for="selJ1">Juez 1</label><select id="selJ1"></select></div>
+      <div class="cfg-fila"><label for="selJ2">Juez 2</label><select id="selJ2"></select></div>
+      <div class="cfg-fila"><label for="selFus">Fusionador</label><select id="selFus"></select></div>
+      <p class="nota-chica">En automático los jueces son modelos que no están peleando. Si no alcanzan, un juez también compite y se avisa.</p>
+    </details>
+
+    <button class="gran pelear" id="btnPelear"><span>⚔️</span> ¡A pelear!</button>
+    <div class="error" id="errArena" role="alert" hidden></div>
+
+    <div id="resultado" hidden>
+      <div class="etapas" id="etapas">
+        <div class="et" data-e="respuestas"><i>1</i> Respuestas</div>
+        <div class="et" data-e="jueces"><i>2</i> Jueces</div>
+        <div class="et" data-e="fusion"><i>3</i> Fusión</div>
+      </div>
+      <div class="avisos" id="avisos"></div>
+      <article class="final" id="cFinal" hidden>
+        <div class="final-top"><h2>🏆 Respuesta fusionada</h2><span class="chip-m" id="finalModelo"></span></div>
+        <div class="final-txt" id="finalTxt"></div>
+        <div class="final-acc">
+          <button class="mini" id="btnCopiar">📋 Copiar</button>
+          <button class="mini" id="btnCompartir">📤 Compartir</button>
+          <button class="mini" id="btnRefusionar">🧬 Otra fusión</button>
+        </div>
+      </article>
+      <section class="card" id="cMarcador" hidden>
+        <h3>📊 Marcador</h3>
+        <div id="equipos"></div>
+        <div id="barras"></div>
+        <div class="acuerdo" id="acuerdo"></div>
+      </section>
+      <section id="cJueces" hidden>
+        <h3 class="sec-t">⚖️ Notas de los jueces</h3>
+        <div id="juecesLista"></div>
+      </section>
+      <section>
+        <h3 class="sec-t">💬 Respuestas</h3>
+        <div id="respuestas"></div>
+      </section>
+      <div class="fila-btns">
+        <button class="sec" id="btnRepetir">🔁 Repetir ronda</button>
+        <button class="sec" id="btnNueva">➕ Nueva ronda</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- RANKING -->
+  <section class="vista" id="vRank" hidden>
+    <h2 class="v-t">🏅 Ranking de modelos</h2>
+    <p class="nota-chica">Se guarda solo en este cel. Gana el que más veces tuvo la mejor respuesta del duelo.</p>
+    <div id="rankLista"></div>
+  </section>
+
+  <!-- HISTORIAL -->
+  <section class="vista" id="vHist" hidden>
+    <h2 class="v-t">🕘 Historial</h2>
+    <div id="histLista"></div>
+  </section>
+
+  <!-- AJUSTES -->
+  <section class="vista" id="vAjustes" hidden>
+    <h2 class="v-t">⚙️ Ajustes</h2>
+    <div class="card" id="estadoLlaves"></div>
+    <div class="card">
+      <label for="inOR" class="etq">Llave de OpenRouter (opcional, gratis)</label>
+      <p class="nota-chica">Con ella aparecen Gemma 4 y Nemotron. Créala en openrouter.ai/keys. Se guarda solo en este cel.</p>
+      <input type="password" id="inOR" placeholder="sk-or-..." autocomplete="off">
+      <button class="sec" id="btnGuardarOR">Guardar llave</button>
+    </div>
+    <div class="card">
+      <button class="sec" id="btnBorrarRank">Borrar ranking</button>
+      <button class="sec" id="btnBorrarHist">Borrar historial</button>
+      <button class="sec peligro" id="btnSalir">Cerrar sesión (borra llaves de este cel)</button>
+    </div>
+    <p class="nota-chica">IA vs IA · todo corre en tu navegador. Los modelos son gratis y a veces se saturan: si uno falla, otro responde y se muestra cuál contestó de verdad.</p>
+  </section>
+</main>
+
+<nav class="nav" id="nav">
+  <button data-v="vArena" class="on"><span>⚔️</span>Arena</button>
+  <button data-v="vRank"><span>🏅</span>Ranking</button>
+  <button data-v="vHist"><span>🕘</span>Historial</button>
+  <button data-v="vAjustes"><span>⚙️</span>Ajustes</button>
+</nav>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/keys.js"></script>
+<script src="js/filtro.js"></script>
+<script src="js/modelos.js"></script>
+<script src="js/juez.js"></script>
+<script src="js/arena.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
